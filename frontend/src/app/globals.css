@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-accent: var(--accent);
+  --color-sidebar: var(--sidebar);
+}
+
+:root {
+  /* Cozy Calico (Default) */
+  --background: #FDFBF7;
+  /* Cream / Off-White */
+  --foreground: #5D4037;
+  /* Warm Brown / Mocha */
+  --accent: #FFAB91;
+  /* Soft Orange / Apricot */
+  --sidebar: #EFEBE9;
+  /* Slightly darker cream */
+}
+
+[data-theme="russian-blue"] {
+  /* Russian Blue */
+  --background: #ECEFF1;
+  /* Cool Grey */
+  --foreground: #37474F;
+  /* Dark Slate */
+  --accent: #4DB6AC;
+  /* Mint Green / Teal */
+  --sidebar: #CFD8DC;
+  /* Slate Blue-ish Grey */
+}
+
+[data-theme="dark"] {
+  --background: #18181b;
+  /* Zinc 900 */
+  --foreground: #f4f4f5;
+  /* Zinc 100 */
+  --accent: #FFAB91;
+  /* Soft Orange (Keep consistent or change) */
+  --sidebar: #27272a;
+  /* Zinc 800 */
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+  transition: background-color 0.3s, color 0.3s;
+}
